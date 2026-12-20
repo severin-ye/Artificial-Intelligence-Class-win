@@ -1,7 +1,7 @@
 # Artificial Intelligence Class Project
 
 [![Python Version](https://img.shields.io/badge/python-3.5%2B-blue.svg)](https://python.org)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-MITNC--1.0-green.svg)](LICENSE)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.16.2-orange.svg)](https://tensorflow.org)
 [![Scikit-learn](https://img.shields.io/badge/scikit--learn-1.5.0-yellow.svg)](https://scikit-learn.org)
 
@@ -174,7 +174,7 @@ Contributions to this project are welcome! Please follow these steps:
 
 ## 📝 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+Severin Ye's original code is available under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). This source-available license permits commercial use except by Anthropic and other excluded parties. Third-party material retains its original terms.
 
 ## 👥 Author
 
